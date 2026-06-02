@@ -1,0 +1,65 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "iphone",
+      "description": "Premium Smartphone",
+      "imageUrl": "https://picsum.photos/seed/iphone/800/800",
+      "imageHint": "smartphone mobile"
+    },
+    {
+      "id": "samsung",
+      "description": "Android Flagship",
+      "imageUrl": "https://picsum.photos/seed/samsung/800/800",
+      "imageHint": "samsung galaxy"
+    },
+    {
+      "id": "laptop",
+      "description": "High Performance Laptop",
+      "imageUrl": "https://picsum.photos/seed/laptop/800/800",
+      "imageHint": "laptop computer"
+    },
+    {
+      "id": "sneakers",
+      "description": "Athletic Sneakers",
+      "imageUrl": "https://picsum.photos/seed/sneakers/800/800",
+      "imageHint": "running shoes"
+    },
+    {
+      "id": "headphones",
+      "description": "Noise Cancelling Headphones",
+      "imageUrl": "https://picsum.photos/seed/audio/800/800",
+      "imageHint": "headphones music"
+    },
+    {
+      "id": "watch",
+      "description": "Smart Fitness Watch",
+      "imageUrl": "https://picsum.photos/seed/watch/800/800",
+      "imageHint": "smartwatch fitness"
+    },
+    {
+      "id": "camera",
+      "description": "Mirrorless Camera",
+      "imageUrl": "https://picsum.photos/seed/camera/800/800",
+      "imageHint": "camera photography"
+    },
+    {
+      "id": "gaming",
+      "description": "Gaming Console",
+      "imageUrl": "https://picsum.photos/seed/console/800/800",
+      "imageHint": "gaming console"
+    },
+    {
+      "id": "clothing",
+      "description": "Designer Apparel",
+      "imageUrl": "https://picsum.photos/seed/fashion/800/800",
+      "imageHint": "fashion clothing"
+    },
+    {
+      "id": "furniture",
+      "description": "Modern Office Chair",
+      "imageUrl": "https://picsum.photos/seed/chair/800/800",
+      "imageHint": "office furniture"
+    }
+  ]
+}
